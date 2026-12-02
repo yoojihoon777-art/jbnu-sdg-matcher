@@ -13,7 +13,7 @@ from boolean_engine import (
 
 
 SDG_NAMES = {
-    1: "곤퇴치",
+    1: "빈곤퇴치",
     2: "기아종식",
     3: "건강과 웰빙",
     4: "양질의 교육",
